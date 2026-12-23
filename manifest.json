@@ -1,0 +1,10 @@
+{
+  "id": "novdora",
+  "name": "Novdora",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Search your Novdora links, insert them into notes, and save URLs to Novdora.",
+  "author": "Novdora",
+  "authorUrl": "https://novdora.uk",
+  "isDesktopOnly": false
+}

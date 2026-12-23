@@ -1,0 +1,17 @@
+.novdora-setting-hint {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  margin-top: 4px;
+}
+
+.novdora-suggestion-title {
+  font-weight: var(--font-semibold);
+}
+
+.novdora-suggestion-meta {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
